@@ -1,5 +1,7 @@
 # BrowserSwitcher
 
+> **바로 다운로드**: [BrowserSwitcher.exe (최신 버전 다운로드)](https://github.com/Legioros-cloud/BrowserSwitcher/releases/latest/download/BrowserSwitcher.exe)
+
 Windows에서 기본 브라우저(Brave, Edge, Chrome)를 클릭 한 번으로 간편하게 전환할 수 있는 초경량 유틸리티입니다.
 
 외부 런타임 설치 없이 Windows 내장 .NET Framework 4.x 환경에서 바로 실행됩니다.
